@@ -1,0 +1,5 @@
+{
+  "babelrc": false,
+  "configFile": false,
+  "presets": ["@babel/preset-typescript"]
+}

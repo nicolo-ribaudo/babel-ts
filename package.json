@@ -1,0 +1,37 @@
+{
+  "name": "babel-ts",
+  "version": "0.1.0",
+  "description": "Transform TypeScript code with Babel first, then TypeScript. Built for gradually migrating transforms from TypeScript to Babel.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@jridgewell/remapping": "^2.3.0"
+  },
+  "peerDependencies": {
+    "@babel/core": "*",
+    "typescript": "*"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.0",
+    "@babel/plugin-syntax-typescript": "^7.25.0",
+    "@babel/plugin-transform-arrow-functions": "^7.25.0",
+    "@babel/plugin-transform-block-scoping": "^7.25.0",
+    "@babel/plugin-transform-nullish-coalescing-operator": "^7.25.0",
+    "@babel/plugin-transform-numeric-separator": "^7.25.0",
+    "@babel/plugin-transform-optional-chaining": "^7.25.0",
+    "@babel/plugin-transform-spread": "^7.25.0",
+    "@babel/plugin-transform-template-literals": "^7.25.0",
+    "@babel/preset-typescript": "^7.25.0",
+    "typescript": "^5.4.0"
+  },
+  "packageManager": "pnpm@10.0.0",
+  "license": "MIT"
+}
